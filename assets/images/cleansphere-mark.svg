@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" role="img" aria-label="CleanSphere Emblem">
+  <defs>
+    <linearGradient id="csOrbTop" x1="12" y1="12" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26966F"/>
+      <stop offset="100%" stop-color="#174C3C"/>
+    </linearGradient>
+    <linearGradient id="csOrbBottom" x1="16" y1="20" x2="31" y2="31" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8CCFB2"/>
+      <stop offset="100%" stop-color="#26966F"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer architectural C-ring -->
+  <path d="M37.99 29.12 A 17.5 17.5 0 1 1 32.77 8.20" stroke="#174C3C" stroke-width="3.1" stroke-linecap="round"/>
+  <!-- Inner concentric calibration arc -->
+  <path d="M9.7 29.2 A 14 14 0 0 1 12.1 12.1" stroke="#8CCFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+  <!-- Central CleanSphere divided orb forming a symmetric S-wave gleam -->
+  <path d="M28.69 14.57 A 10 10 0 0 0 14.34 28.43 C 17.2 20.2 24.8 21.6 28.69 14.57 Z" fill="url(#csOrbTop)"/>
+  <path d="M29.66 15.57 A 10 10 0 0 1 15.31 29.43 C 19.2 22.4 26.8 23.8 29.66 15.57 Z" fill="url(#csOrbBottom)"/>
+  <!-- Precision four-point architectural gleam in C aperture -->
+  <path d="M35.5 5.2 Q 36.2 9.8 40.8 10.5 Q 36.2 11.2 35.5 15.8 Q 34.8 11.2 30.2 10.5 Q 34.8 9.8 35.5 5.2 Z" fill="#C4D96B"/>
+</svg>

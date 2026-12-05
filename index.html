@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CleanSphere | Commercial Cleaning &amp; Facility Maintenance Services</title>
+  <meta name="description" content="CleanSphere delivers dependable office cleaning, commercial cleaning, industrial cleaning, housekeeping, and customized facility maintenance solutions.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/cleansphere-mark.svg">
+  <script>
+    (function () {
+      var t = localStorage.getItem('cleansphere-theme');
+      var d = localStorage.getItem('cleansphere-dir');
+      if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      if (d === 'rtl') document.documentElement.setAttribute('dir', 'rtl');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__tagline">
+        <span class="utility-bar__dot" aria-hidden="true"></span>
+        <span>Commercial Cleaning &amp; Customized Facility Maintenance</span>
+      </div>
+      <div class="utility-bar__actions">
+        <a class="utility-bar__link" href="pages/home-2.html">Specialized Facility Solutions</a>
+        <a class="utility-bar__link" href="pages/pricing.html">Pricing</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Global Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="CleanSphere Home">
+        <svg class="brand-logo__mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path class="brand-logo__ring" d="M37.99 29.12 A 17.5 17.5 0 1 1 32.77 8.20" stroke-width="3.1" stroke-linecap="round"/>
+          <path d="M9.7 29.2 A 14 14 0 0 1 12.1 12.1" stroke="#8CCFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+          <path class="brand-logo__orb-top" d="M28.69 14.57 A 10 10 0 0 0 14.34 28.43 C 17.2 20.2 24.8 21.6 28.69 14.57 Z"/>
+          <path class="brand-logo__orb-bottom" d="M29.66 15.57 A 10 10 0 0 1 15.31 29.43 C 19.2 22.4 26.8 23.8 29.66 15.57 Z"/>
+          <path class="brand-logo__gleam" d="M35.5 5.2 Q 36.2 9.8 40.8 10.5 Q 36.2 11.2 35.5 15.8 Q 34.8 11.2 30.2 10.5 Q 34.8 9.8 35.5 5.2 Z"/>
+        </svg>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name"><span class="brand-logo__clean">Clean</span><span class="brand-logo__sphere">Sphere</span></span>
+          <span class="brand-logo__sub">Commercial Care</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <div class="nav-item">
+          <a class="nav-link is-active" href="index.html" data-nav-match="index.html">Home</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="pages/home-2.html" data-nav-match="home-2.html">Home 2</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="pages/about.html" data-nav-match="about.html">About</a>
+        </div>
+
+        <div class="nav-item" data-dropdown>
+          <a class="nav-link" href="pages/services.html" data-nav-match="services.html,service-details.html" data-dropdown-trigger aria-expanded="false">
+            Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a class="nav-dropdown__link" href="pages/services.html" data-nav-match="services.html" role="menuitem">
+              All Cleaning Services
+              <span>Complete facility maintenance catalog</span>
+            </a>
+            <a class="nav-dropdown__link" href="pages/services.html#office-commercial" role="menuitem">
+              Office &amp; Commercial
+              <span>Daily desks, floors &amp; washrooms</span>
+            </a>
+            <a class="nav-dropdown__link" href="pages/services.html#industrial" role="menuitem">
+              Industrial Cleaning
+              <span>Factories, warehouses &amp; bays</span>
+            </a>
+            <a class="nav-dropdown__link" href="pages/services.html#housekeeping-deep" role="menuitem">
+              Housekeeping &amp; Deep Clean
+              <span>Intensive periodic surface care</span>
+            </a>
+            <a class="nav-dropdown__link" href="pages/home-2.html#industries" role="menuitem">
+              Industries Served
+              <span>Sector-specific facility cleaning</span>
+            </a>
+            <a class="nav-dropdown__link" href="pages/service-details.html" data-nav-match="service-details.html" role="menuitem">
+              Service Details Explorer
+              <span>Interactive scope &amp; workflow guide</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="pages/blog.html" data-nav-match="blog.html,blog-details.html">Blog</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="pages/pricing.html" data-nav-match="pricing.html">Pricing</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="pages/contact.html" data-nav-match="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <button class="icon-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to Dark Mode" title="Toggle Dark / Light Mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" style="display:none;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button class="icon-toggle" type="button" data-dir-toggle aria-pressed="false" aria-label="Switch layout to Right-to-Left" title="Toggle LTR / RTL">
+          <span data-dir-label>RTL</span>
+        </button>
+
+        <div class="header-ctas">
+          <a class="btn btn--primary btn--sm" href="pages/contact.html?enquiry=quote#enquiry-form">Request a Quote</a>
+        </div>
+
+        <button class="mobile-toggle" type="button" data-mobile-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <a class="brand-logo" href="index.html" aria-label="CleanSphere Home">
+        <svg class="brand-logo__mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path class="brand-logo__ring" d="M37.99 29.12 A 17.5 17.5 0 1 1 32.77 8.20" stroke-width="3.1" stroke-linecap="round"/>
+          <path d="M9.7 29.2 A 14 14 0 0 1 12.1 12.1" stroke="#8CCFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+          <path class="brand-logo__orb-top" d="M28.69 14.57 A 10 10 0 0 0 14.34 28.43 C 17.2 20.2 24.8 21.6 28.69 14.57 Z"/>
+          <path class="brand-logo__orb-bottom" d="M29.66 15.57 A 10 10 0 0 1 15.31 29.43 C 19.2 22.4 26.8 23.8 29.66 15.57 Z"/>
+          <path class="brand-logo__gleam" d="M35.5 5.2 Q 36.2 9.8 40.8 10.5 Q 36.2 11.2 35.5 15.8 Q 34.8 11.2 30.2 10.5 Q 34.8 9.8 35.5 5.2 Z"/>
+        </svg>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name"><span class="brand-logo__clean">Clean</span><span class="brand-logo__sphere">Sphere</span></span>
+          <span class="brand-logo__sub">Commercial Care</span>
+        </span>
+      </a>
+      <button class="icon-toggle" type="button" data-mobile-close aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
+      <a class="mobile-nav-link is-active" href="index.html" data-nav-match="index.html">Home</a>
+      <a class="mobile-nav-link" href="pages/home-2.html" data-nav-match="home-2.html">Home 2</a>
+      <a class="mobile-nav-link" href="pages/about.html" data-nav-match="about.html">About</a>
+      <a class="mobile-nav-link" href="pages/services.html" data-nav-match="services.html,service-details.html">Services</a>
+      <div class="mobile-nav-sub">
+        <a href="pages/services.html#office-commercial">Office &amp; Commercial</a>
+        <a href="pages/services.html#industrial">Industrial Cleaning</a>
+        <a href="pages/services.html#housekeeping-deep">Housekeeping &amp; Deep Clean</a>
+        <a href="pages/home-2.html#industries">Industries Served</a>
+        <a href="pages/service-details.html">Service Details Guide</a>
+      </div>
+      <a class="mobile-nav-link" href="pages/blog.html" data-nav-match="blog.html,blog-details.html">Blog</a>
+      <a class="mobile-nav-link" href="pages/pricing.html" data-nav-match="pricing.html">Pricing</a>
+      <a class="mobile-nav-link" href="pages/contact.html" data-nav-match="contact.html">Contact</a>
+    </nav>
+
+    <div class="mobile-drawer__footer">
+      <a class="btn btn--primary" href="pages/contact.html?enquiry=quote#enquiry-form">Request a Quote</a>
+    </div>
+  </aside>
+
+  <!-- Main Content: Strictly 6 Sections -->
+  <main id="main-content">
+
+    <!-- Section 1: Hero -->
+    <section class="hero-editorial">
+      <div class="container hero-editorial__grid">
+        <div>
+          <span class="eyebrow">Commercial Cleaning &amp; Facility Care</span>
+          <h1 class="hero-editorial__title">A Cleaner Space. A Healthier Workplace. A Better Experience.</h1>
+          <p class="hero-editorial__lead">
+            CleanSphere partners with businesses and property managers to deliver dependable office cleaning, commercial cleaning, industrial cleaning, housekeeping, and customized facility maintenance tailored to your operational standards.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn--primary btn--lg" href="pages/contact.html?enquiry=quote#enquiry-form">
+              Request a Quote
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--secondary btn--lg" href="pages/services.html">Explore Our Services</a>
+          </div>
+
+          <div class="hero-pillars">
+            <div>
+              <div class="hero-pillar__title">Trained Personnel</div>
+              <p class="hero-pillar__desc">Consistent routines across desks, lobbies, and shared spaces.</p>
+            </div>
+            <div>
+              <div class="hero-pillar__title">Flexible Schedules</div>
+              <p class="hero-pillar__desc">Daily, weekly, monthly, or periodic deep-cleaning cycles.</p>
+            </div>
+            <div>
+              <div class="hero-pillar__title">Site-First Planning</div>
+              <p class="hero-pillar__desc">Scoped around your layout, traffic, and surface finishes.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual__frame" data-lightbox data-lightbox-caption="CleanSphere maintained corporate workspace lobby and workstation environment">
+            <img src="assets/images/hero-office-main.jpg" alt="Sunlit modern architectural commercial workplace lobby with spotless terrazzo stone floors and oak workstations" width="1200" height="800">
+            <span class="media-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg>
+            </span>
+          </div>
+          <div class="hero-caption-card">
+            <div>
+              <div class="hero-caption-card__title">Looking for specialized industry solutions?</div>
+              <p class="hero-caption-card__text">Explore corporate, hospitality, retail, and warehouse facility programs.</p>
+            </div>
+            <a class="text-link" href="pages/home-2.html">
+              Home 2 Overview
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About CleanSphere -->
+    <section class="section section--surface">
+      <div class="container split-showcase">
+        <div class="media-frame media-frame--4x3 reveal" data-lightbox data-lightbox-caption="Commercial glass and exterior maintenance executed by trained CleanSphere personnel">
+          <img src="assets/images/about-team-precision.jpg" alt="Commercial cleaning specialist maintaining corporate building glazing" loading="lazy" width="1200" height="800">
+          <span class="media-zoom-hint" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg>
+          </span>
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow">About CleanSphere</span>
+          <h2 class="section-title">Structured Facility Care Built Around Reliability and Detail</h2>
+          <p class="section-lead">
+            Every commercial environment functions best when hygiene and presentation are handled consistently behind the scenes. CleanSphere provides structured, customer-focused cleaning services tailored to how your team and visitors use your building.
+          </p>
+          <blockquote class="editorial-quote">
+            Dependable routines, attentive supervision, and customized scopes keep workplaces spotless day after day.
+          </blockquote>
+          <p>
+            Instead of rigid one-size-fits-all checklists, we assess your rooms, floor finishes, and occupancy timings first—delivering customized service plans backed by clear communication.
+          </p>
+          <div class="btn-group" style="margin-top:1.5rem;">
+            <a class="btn btn--secondary" href="pages/about.html">
+              About Our Approach
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Core Cleaning Services -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Our Core Cleaning Services</span>
+            <h2 class="section-title">Comprehensive Programs for Commercial &amp; Industrial Environments</h2>
+          </div>
+          <p class="section-lead">
+            Select an individual service scope or combine routine upkeep with scheduled periodic care across your property.
+          </p>
+        </div>
+
+        <div class="feature-grid-3">
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/images/service-office.jpg" alt="Spotless modern corporate office corridor and lounge seating" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">01 · OFFICE</span>
+              <h3 class="service-card__title">Office Cleaning</h3>
+              <p class="service-card__desc">Daily and scheduled cleaning for workstations, executive suites, meeting rooms, pantries, and washrooms.</p>
+              <div class="service-card__footer">
+                <a class="text-link" href="pages/service-details.html?service=office-cleaning">
+                  View Service Details
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/images/service-commercial.jpg" alt="Bright architectural commercial atrium floor with cleaning upkeep" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">02 · COMMERCIAL</span>
+              <h3 class="service-card__title">Commercial Cleaning</h3>
+              <p class="service-card__desc">Customer-facing cleaning care for retail spaces, shopping centres, showrooms, and commercial building lobbies.</p>
+              <div class="service-card__footer">
+                <a class="text-link" href="pages/service-details.html?service=commercial-cleaning">
+                  View Service Details
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/images/service-industrial.jpg" alt="Clean modern logistics warehouse aisle with illuminated racking" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">03 · INDUSTRIAL</span>
+              <h3 class="service-card__title">Industrial Cleaning</h3>
+              <p class="service-card__desc">Condition-adapted cleaning for factories, warehouses, and storage areas planned through site safety assessments.</p>
+              <div class="service-card__footer">
+                <a class="text-link" href="pages/service-details.html?service=industrial-cleaning">
+                  View Service Details
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/images/service-housekeeping.jpg" alt="Immaculate modern commercial washroom with clean glass and fixtures" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">04 · HOUSEKEEPING</span>
+              <h3 class="service-card__title">Housekeeping Services</h3>
+              <p class="service-card__desc">Ongoing washroom maintenance, common area upkeep, lounge readiness, and daytime amenity support.</p>
+              <div class="service-card__footer">
+                <a class="text-link" href="pages/service-details.html?service=housekeeping">
+                  View Service Details
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/images/service-deep-clean.jpg" alt="Gloved technician wiping commercial desk surface with microfiber cloth and spray" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">05 · DEEP CARE</span>
+              <h3 class="service-card__title">Deep Cleaning</h3>
+              <p class="service-card__desc">Intensive periodic surface restoration, floor scrubbing, tile and grout detailing, and pre-occupancy resets.</p>
+              <div class="service-card__footer">
+                <a class="text-link" href="pages/service-details.html?service=deep-cleaning">
+                  View Service Details
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/images/service-maintenance.jpg" alt="Multi-level marble and glass commercial office building atrium" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">06 · CUSTOMIZED</span>
+              <h3 class="service-card__title">Customized Facility Maintenance</h3>
+              <p class="service-card__desc">Integrated daily, weekly, monthly, and periodic deep-cleaning schedules coordinated under one tailored plan.</p>
+              <div class="service-card__footer">
+                <a class="text-link" href="pages/service-details.html?service=customized-maintenance">
+                  View Service Details
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Why Choose CleanSphere (Image-Led Editorial Specification) -->
+    <section class="section section--surface">
+      <div class="container why-layout">
+        <div class="why-layout__media reveal">
+          <span class="eyebrow">Why Choose CleanSphere</span>
+          <h2 class="section-title">Disciplined Execution Backed by Clear Service Planning</h2>
+          <p class="section-lead" style="margin-bottom:1.5rem;">
+            Clean environments depend on thoughtful scoping, consistent personnel, and responsive communication rather than rushed shortcuts.
+          </p>
+          <div class="media-frame media-frame--16x10" data-lightbox data-lightbox-caption="CleanSphere maintained corporate lounge and lobby interior">
+            <img src="assets/images/why-cleansphere-inspection.jpg" alt="Clean modern commercial building lounge lobby with sunlit floor reflections" loading="lazy" width="1200" height="800">
+            <span class="media-zoom-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="why-list reveal">
+          <div class="why-row">
+            <span class="why-row__num">01</span>
+            <div>
+              <h3>Professional Cleaning Approach</h3>
+              <p>Trained cleaning personnel follow documented checklists, surface-safe workflows, and discreet on-site conduct suited to active workplaces.</p>
+            </div>
+          </div>
+          <div class="why-row">
+            <span class="why-row__num">02</span>
+            <div>
+              <h3>Customized Service Plans</h3>
+              <p>Every scope reflects your exact facility layout, floor materials, high-traffic zones, and operational priorities.</p>
+            </div>
+          </div>
+          <div class="why-row">
+            <span class="why-row__num">03</span>
+            <div>
+              <h3>Consistent Cleaning Schedules</h3>
+              <p>Scheduled service windows keep desks, reception lobbies, washrooms, and operational bays maintained reliably on time.</p>
+            </div>
+          </div>
+          <div class="why-row">
+            <span class="why-row__num">04</span>
+            <div>
+              <h3>Attention to Detail</h3>
+              <p>High-touch hardware, glass partitions, skirting corners, and shared amenities receive deliberate care alongside visible floor areas.</p>
+            </div>
+          </div>
+          <div class="why-row">
+            <span class="why-row__num">05</span>
+            <div>
+              <h3>Flexible Service Requirements</h3>
+              <p>Adapt service frequency, shift timing, or periodic deep-cleaning add-ons as your occupancy or seasonal activity changes.</p>
+            </div>
+          </div>
+          <div class="why-row">
+            <span class="why-row__num">06</span>
+            <div>
+              <h3>Reliable Communication</h3>
+              <p>Clear points of contact and regular quality reviews make adjustments straightforward whenever facility priorities shift.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Our Cleaning Process -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Our Cleaning Process</span>
+          <h2 class="section-title">Five Structured Steps From Initial Enquiry to Ongoing Care</h2>
+          <p class="section-lead">
+            Every engagement starts with listening closely to your building needs and assessing your space before finalizing any service schedule.
+          </p>
+        </div>
+
+        <div class="process-track reveal">
+          <article class="process-step">
+            <span class="process-step__index">01</span>
+            <h3>Understand Facility Requirements</h3>
+            <p>Review your property type, daily occupancy, preferred hours, and specific hygiene priorities.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-step__index">02</span>
+            <h3>Arrange Site Assessment</h3>
+            <p>Conduct an on-site walkthrough to inspect surfaces, access logistics, and operational zones.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-step__index">03</span>
+            <h3>Recommend a Cleaning Plan</h3>
+            <p>Prepare a clear scope of work covering daily, weekly, and periodic tasks tailored to your facility.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-step__index">04</span>
+            <h3>Schedule Cleaning Services</h3>
+            <p>Assign trained personnel and lock in service windows aligned with your business hours.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-step__index">05</span>
+            <h3>Deliver &amp; Review Service</h3>
+            <p>Execute structured routines consistently and review service quality on a regular cadence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Final CTA -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <span class="eyebrow" style="color:var(--accent-highlight);">Get Started With CleanSphere</span>
+            <h2>Let's Create a Cleaner, Better-Managed Space.</h2>
+            <p>
+              Tell us about your workplace, commercial property, or industrial premises to request a customized quotation or schedule a site visit assessment.
+            </p>
+          </div>
+          <div class="cta-banner__actions">
+            <a class="btn btn--lime btn--lg" href="pages/contact.html?enquiry=quote#enquiry-form">Request a Quote</a>
+            <a class="btn btn--outline-light btn--lg" href="pages/contact.html?enquiry=visit#enquiry-form">Schedule a Site Visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="index.html">
+            <svg class="brand-logo__mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path class="brand-logo__ring" d="M37.99 29.12 A 17.5 17.5 0 1 1 32.77 8.20" stroke-width="3.1" stroke-linecap="round"/>
+          <path d="M9.7 29.2 A 14 14 0 0 1 12.1 12.1" stroke="#8CCFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+          <path class="brand-logo__orb-top" d="M28.69 14.57 A 10 10 0 0 0 14.34 28.43 C 17.2 20.2 24.8 21.6 28.69 14.57 Z"/>
+          <path class="brand-logo__orb-bottom" d="M29.66 15.57 A 10 10 0 0 1 15.31 29.43 C 19.2 22.4 26.8 23.8 29.66 15.57 Z"/>
+          <path class="brand-logo__gleam" d="M35.5 5.2 Q 36.2 9.8 40.8 10.5 Q 36.2 11.2 35.5 15.8 Q 34.8 11.2 30.2 10.5 Q 34.8 9.8 35.5 5.2 Z"/>
+        </svg>
+            <span class="brand-logo__text">
+          <span class="brand-logo__name"><span class="brand-logo__clean">Clean</span><span class="brand-logo__sphere">Sphere</span></span>
+          <span class="brand-logo__sub">Commercial Care</span>
+        </span>
+          </a>
+          <p>
+            Professional commercial cleaning and customized facility maintenance built around dependable routines, trained personnel, and attentive service planning.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home 1 — General Cleaning</a></li>
+            <li><a href="pages/home-2.html">Home 2 — Specialized Solutions</a></li>
+            <li><a href="pages/about.html">About Us</a></li>
+            <li><a href="pages/blog.html">Blog &amp; Insights</a></li>
+            <li><a href="pages/contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Cleaning Services</h3>
+          <ul class="footer-links">
+            <li><a href="pages/service-details.html?service=office-cleaning">Office Cleaning</a></li>
+            <li><a href="pages/service-details.html?service=commercial-cleaning">Commercial Cleaning</a></li>
+            <li><a href="pages/service-details.html?service=industrial-cleaning">Industrial Cleaning</a></li>
+            <li><a href="pages/service-details.html?service=housekeeping">Housekeeping Services</a></li>
+            <li><a href="pages/service-details.html?service=deep-cleaning">Deep Cleaning</a></li>
+            <li><a href="pages/service-details.html?service=customized-maintenance">Customized Maintenance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Industries Served</h3>
+          <ul class="footer-links">
+            <li><a href="pages/home-2.html#industries">Corporate &amp; Offices</a></li>
+            <li><a href="pages/home-2.html#industries">Retail &amp; Shopping</a></li>
+            <li><a href="pages/home-2.html#industries">Hospitality &amp; Venues</a></li>
+            <li><a href="pages/home-2.html#industries">Manufacturing &amp; Warehousing</a></li>
+            <li><a href="pages/services.html#industries">Healthcare &amp; Education</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Pricing &amp; Contact</h3>
+          <ul class="footer-links">
+            <li><a href="pages/pricing.html#essential">Essential Package</a></li>
+            <li><a href="pages/pricing.html#professional">Professional Package</a></li>
+            <li><a href="pages/pricing.html#comprehensive">Comprehensive Package</a></li>
+            <li><a href="pages/pricing.html#comparison">Package Comparison</a></li>
+            <li><a href="pages/contact.html">[Editable Office Address]</a></li>
+            <li><a href="pages/contact.html">[enquiries@cleansphere.example]</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <div>
+          <h3>Facility Hygiene Updates</h3>
+          <p>Receive practical workplace cleaning guides. (Front-end preview: no external list is connected.)</p>
+        </div>
+        <div>
+          <form class="newsletter-form" data-newsletter-form novalidate>
+            <label class="visually-hidden" for="footer-newsletter-email">Email address</label>
+            <input id="footer-newsletter-email" type="email" placeholder="Enter your business email" required>
+            <button class="btn btn--lime" type="submit">Subscribe</button>
+          </form>
+          <p data-newsletter-feedback style="margin-top:0.45rem;font-size:0.78rem;" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; CleanSphere Commercial Cleaning Services. Editable front-end website template.</span>
+        <div class="footer-bottom__links">
+          <a href="pages/sitemap.html">Sitemap</a>
+          <a href="pages/terms.html">Terms &amp; Conditions</a>
+          <a href="pages/privacy.html">Privacy Policy</a>
+          <a href="pages/contact.html?enquiry=quote#enquiry-form">Request a Quote</a>
+          <a href="pages/contact.html?enquiry=visit#enquiry-form">Schedule a Site Visit</a>
+          <a href="pages/maintenance.html">Maintenance Page</a>
+          <a href="pages/404.html">404 Error Page</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

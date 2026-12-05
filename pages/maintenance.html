@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scheduled Maintenance &amp; Coming Soon | CleanSphere</title>
+  <meta name="description" content="CleanSphere digital maintenance and coming soon announcement page with live countdown timer.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/cleansphere-mark.svg">
+  <script>
+    (function () {
+      var t = localStorage.getItem('cleansphere-theme');
+      var d = localStorage.getItem('cleansphere-dir');
+      if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      if (d === 'rtl') document.documentElement.setAttribute('dir', 'rtl');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__tagline">
+        <span class="utility-bar__dot" aria-hidden="true"></span>
+        <span>Commercial Cleaning &amp; Customized Facility Maintenance</span>
+      </div>
+      <div class="utility-bar__actions">
+        <a class="utility-bar__link" href="home-2.html">Specialized Facility Solutions</a>
+        <a class="utility-bar__link" href="pricing.html">Pricing</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../index.html" aria-label="CleanSphere Home">
+        <svg class="brand-logo__mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path class="brand-logo__ring" d="M37.99 29.12 A 17.5 17.5 0 1 1 32.77 8.20" stroke-width="3.1" stroke-linecap="round"/>
+          <path d="M9.7 29.2 A 14 14 0 0 1 12.1 12.1" stroke="#8CCFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+          <path class="brand-logo__orb-top" d="M28.69 14.57 A 10 10 0 0 0 14.34 28.43 C 17.2 20.2 24.8 21.6 28.69 14.57 Z"/>
+          <path class="brand-logo__orb-bottom" d="M29.66 15.57 A 10 10 0 0 1 15.31 29.43 C 19.2 22.4 26.8 23.8 29.66 15.57 Z"/>
+          <path class="brand-logo__gleam" d="M35.5 5.2 Q 36.2 9.8 40.8 10.5 Q 36.2 11.2 35.5 15.8 Q 34.8 11.2 30.2 10.5 Q 34.8 9.8 35.5 5.2 Z"/>
+        </svg>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name"><span class="brand-logo__clean">Clean</span><span class="brand-logo__sphere">Sphere</span></span>
+          <span class="brand-logo__sub">Commercial Care</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <div class="nav-item">
+          <a class="nav-link" href="../index.html" data-nav-match="index.html">Home</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="home-2.html" data-nav-match="home-2.html">Home 2</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="about.html" data-nav-match="about.html">About</a>
+        </div>
+
+        <div class="nav-item" data-dropdown>
+          <a class="nav-link" href="services.html" data-nav-match="services.html,service-details.html" data-dropdown-trigger aria-expanded="false">
+            Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a class="nav-dropdown__link" href="services.html" data-nav-match="services.html" role="menuitem">
+              All Cleaning Services
+              <span>Complete facility maintenance catalog</span>
+            </a>
+            <a class="nav-dropdown__link" href="services.html#office-commercial" role="menuitem">
+              Office &amp; Commercial
+              <span>Daily desks, floors &amp; washrooms</span>
+            </a>
+            <a class="nav-dropdown__link" href="services.html#industrial" role="menuitem">
+              Industrial Cleaning
+              <span>Factories, warehouses &amp; bays</span>
+            </a>
+            <a class="nav-dropdown__link" href="services.html#housekeeping-deep" role="menuitem">
+              Housekeeping &amp; Deep Clean
+              <span>Intensive periodic surface care</span>
+            </a>
+            <a class="nav-dropdown__link" href="home-2.html#industries" role="menuitem">
+              Industries Served
+              <span>Sector-specific facility cleaning</span>
+            </a>
+            <a class="nav-dropdown__link" href="service-details.html" data-nav-match="service-details.html" role="menuitem">
+              Service Details Explorer
+              <span>Interactive scope &amp; workflow guide</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="blog.html" data-nav-match="blog.html,blog-details.html">Blog</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="pricing.html" data-nav-match="pricing.html">Pricing</a>
+        </div>
+
+        <div class="nav-item">
+          <a class="nav-link" href="contact.html" data-nav-match="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <button class="icon-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to Dark Mode" title="Toggle Dark / Light Mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" style="display:none;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button class="icon-toggle" type="button" data-dir-toggle aria-pressed="false" aria-label="Switch layout to Right-to-Left" title="Toggle LTR / RTL">
+          <span data-dir-label>RTL</span>
+        </button>
+
+        <div class="header-ctas">
+          <a class="btn btn--primary btn--sm" href="contact.html?enquiry=quote#enquiry-form">Request a Quote</a>
+        </div>
+
+        <button class="mobile-toggle" type="button" data-mobile-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <a class="brand-logo" href="../index.html" aria-label="CleanSphere Home">
+        <svg class="brand-logo__mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path class="brand-logo__ring" d="M37.99 29.12 A 17.5 17.5 0 1 1 32.77 8.20" stroke-width="3.1" stroke-linecap="round"/>
+          <path d="M9.7 29.2 A 14 14 0 0 1 12.1 12.1" stroke="#8CCFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+          <path class="brand-logo__orb-top" d="M28.69 14.57 A 10 10 0 0 0 14.34 28.43 C 17.2 20.2 24.8 21.6 28.69 14.57 Z"/>
+          <path class="brand-logo__orb-bottom" d="M29.66 15.57 A 10 10 0 0 1 15.31 29.43 C 19.2 22.4 26.8 23.8 29.66 15.57 Z"/>
+          <path class="brand-logo__gleam" d="M35.5 5.2 Q 36.2 9.8 40.8 10.5 Q 36.2 11.2 35.5 15.8 Q 34.8 11.2 30.2 10.5 Q 34.8 9.8 35.5 5.2 Z"/>
+        </svg>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name"><span class="brand-logo__clean">Clean</span><span class="brand-logo__sphere">Sphere</span></span>
+          <span class="brand-logo__sub">Commercial Care</span>
+        </span>
+      </a>
+      <button class="icon-toggle" type="button" data-mobile-close aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
+      <a class="mobile-nav-link" href="../index.html" data-nav-match="index.html">Home</a>
+      <a class="mobile-nav-link" href="home-2.html" data-nav-match="home-2.html">Home 2</a>
+      <a class="mobile-nav-link" href="about.html" data-nav-match="about.html">About</a>
+      <a class="mobile-nav-link" href="services.html" data-nav-match="services.html,service-details.html">Services</a>
+      <div class="mobile-nav-sub">
+        <a href="services.html#office-commercial">Office &amp; Commercial</a>
+        <a href="services.html#industrial">Industrial Cleaning</a>
+        <a href="services.html#housekeeping-deep">Housekeeping &amp; Deep Clean</a>
+        <a href="home-2.html#industries">Industries Served</a>
+        <a href="service-details.html">Service Details Guide</a>
+      </div>
+      <a class="mobile-nav-link" href="blog.html" data-nav-match="blog.html,blog-details.html">Blog</a>
+      <a class="mobile-nav-link" href="pricing.html" data-nav-match="pricing.html">Pricing</a>
+      <a class="mobile-nav-link" href="contact.html" data-nav-match="contact.html">Contact</a>
+    </nav>
+
+    <div class="mobile-drawer__footer">
+      <a class="btn btn--primary" href="contact.html?enquiry=quote#enquiry-form">Request a Quote</a>
+    </div>
+  </aside>
+
+  <main id="main-content" class="status-section">
+    <div class="container status-grid">
+      <div>
+        <span class="badge badge--lime" style="margin-bottom:1.15rem;">Scheduled Maintenance &amp; Coming Soon</span>
+        <h1 class="page-hero__title">We Are Refreshing This Experience.</h1>
+        <p class="page-hero__lead">
+          CleanSphere is carrying out planned site updates to keep our digital facility guides clear, responsive, and effortless to navigate. Commercial cleaning quotations and site-visit enquiries remain open.
+        </p>
+
+        <!-- Live Countdown Timer -->
+        <div id="maintenance-countdown" class="maintenance-timer" data-target-date="" aria-label="Estimated maintenance refresh countdown">
+          <div class="maintenance-timer__head">
+            <span class="maintenance-timer__label">
+              <span class="maintenance-timer__pulse" aria-hidden="true"></span>
+              Estimated Refresh Window
+            </span>
+            <span id="maintenance-timer-status" class="maintenance-timer__note">Configurable front-end timer</span>
+          </div>
+          <div class="timer-grid">
+            <div class="timer-cell">
+              <span class="timer-cell__value" data-timer-days>03</span>
+              <span class="timer-cell__unit">Days</span>
+            </div>
+            <div class="timer-cell">
+              <span class="timer-cell__value" data-timer-hours>14</span>
+              <span class="timer-cell__unit">Hours</span>
+            </div>
+            <div class="timer-cell">
+              <span class="timer-cell__value" data-timer-mins>25</span>
+              <span class="timer-cell__unit">Minutes</span>
+            </div>
+            <div class="timer-cell">
+              <span class="timer-cell__value" data-timer-secs>00</span>
+              <span class="timer-cell__unit">Seconds</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Email Notification Demo Form -->
+        <div class="form-panel" style="margin-top:1.5rem;">
+          <h2 style="font-size:1.15rem;margin-bottom:0.35rem;">Request a Launch Notification (Demo)</h2>
+          <p style="font-size:0.875rem;margin-bottom:1rem;">
+            Front-end validation preview only—no email list backend is connected.
+          </p>
+
+          <form id="maintenance-notify-form" novalidate>
+            <div class="notify-form-row">
+              <div class="form-field">
+                <label class="visually-hidden" for="notify-email">Email Address</label>
+                <input id="notify-email" class="form-control" type="email" placeholder="name@company.com" data-validate="required|email" required>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+              <button class="btn btn--primary" type="submit" style="min-height:46px;">Notify Me</button>
+            </div>
+            <div id="notify-feedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="btn-group" style="margin-top:1.5rem;">
+          <a class="btn btn--secondary" href="../index.html">Back to Home</a>
+          <a class="btn btn--primary" href="contact.html">Contact CleanSphere</a>
+        </div>
+      </div>
+
+      <!-- Custom Architectural Facility Maintenance Vector Illustration -->
+      <figure class="maintenance-vector">
+        <svg viewBox="0 0 560 440" fill="none" role="img" aria-label="Architectural vector illustration of a modern glass commercial facility surrounded by CleanSphere calibration rings">
+          <defs>
+            <linearGradient id="mvBuildingGlass" x1="165" y1="95" x2="395" y2="335" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#DCECE3"/>
+              <stop offset="100%" stop-color="#8CCFB2" stop-opacity="0.65"/>
+            </linearGradient>
+            <linearGradient id="mvWingShade" x1="110" y1="180" x2="175" y2="335" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#26966F"/>
+              <stop offset="100%" stop-color="#174C3C"/>
+            </linearGradient>
+            <linearGradient id="mvSweepArc" x1="110" y1="60" x2="450" y2="380" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#26966F"/>
+              <stop offset="55%" stop-color="#8CCFB2"/>
+              <stop offset="100%" stop-color="#C4D96B"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Soft Ground Shadow & Plinth -->
+          <ellipse cx="280" cy="364" rx="190" ry="22" fill="#8CCFB2" fill-opacity="0.22"/>
+          <rect x="92" y="338" width="376" height="14" rx="7" fill="#174C3C"/>
+          <rect x="112" y="328" width="336" height="10" rx="4" fill="#26966F" fill-opacity="0.35"/>
+
+          <!-- Outer Calibration Orbit Rings -->
+          <circle cx="280" cy="212" r="186" stroke="#8CCFB2" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.55"/>
+          <g class="mv-orbit">
+            <path d="M 454 275 A 185 185 0 1 1 395 66" stroke="url(#mvSweepArc)" stroke-width="3.2" stroke-linecap="round"/>
+            <circle cx="454" cy="275" r="5.5" fill="#C4D96B"/>
+          </g>
+          <circle cx="280" cy="212" r="146" stroke="#26966F" stroke-width="1.2" opacity="0.25"/>
+
+          <!-- Left Architectural Wing -->
+          <rect x="116" y="184" width="70" height="144" rx="6" fill="url(#mvWingShade)"/>
+          <line x1="132" y1="208" x2="170" y2="208" stroke="#DCECE3" stroke-width="2" stroke-opacity="0.55"/>
+          <line x1="132" y1="230" x2="170" y2="230" stroke="#DCECE3" stroke-width="2" stroke-opacity="0.55"/>
+          <line x1="132" y1="252" x2="170" y2="252" stroke="#DCECE3" stroke-width="2" stroke-opacity="0.55"/>
+          <line x1="132" y1="274" x2="170" y2="274" stroke="#DCECE3" stroke-width="2" stroke-opacity="0.55"/>
+          <line x1="132" y1="296" x2="170" y2="296" stroke="#DCECE3" stroke-width="2" stroke-opacity="0.55"/>
+
+          <!-- Main Central Glass Facility Tower -->
+          <rect x="176" y="106" width="208" height="222" rx="8" fill="#174C3C"/>
+          <rect x="184" y="114" width="192" height="206" rx="5" fill="url(#mvBuildingGlass)"/>
+
+          <!-- Clean Architectural Curtain-Wall Mullions & Glazing Sheen -->
+          <path d="M 196 320 L 310 114 L 348 114 L 234 320 Z" fill="#FFFFFF" fill-opacity="0.32"/>
+          <path d="M 254 320 L 368 114 L 376 114 L 270 320 Z" fill="#FFFFFF" fill-opacity="0.18"/>
+          <g stroke="#174C3C" stroke-width="1.6" stroke-opacity="0.26">
+            <line x1="232" y1="114" x2="232" y2="320"/>
+            <line x1="280" y1="114" x2="280" y2="320"/>
+            <line x1="328" y1="114" x2="328" y2="320"/>
+            <line x1="184" y1="156" x2="376" y2="156"/>
+            <line x1="184" y1="198" x2="376" y2="198"/>
+            <line x1="184" y1="240" x2="376" y2="240"/>
+            <line x1="184" y1="282" x2="376" y2="282"/>
+          </g>
+
+          <!-- Entrance Atrium Canopy & Clean Lobby Doors -->
+          <rect x="242" y="274" width="76" height="54" rx="4" fill="#174C3C"/>
+          <rect x="252" y="284" width="24" height="44" rx="2" fill="#8CCFB2" fill-opacity="0.65"/>
+          <rect x="284" y="284" width="24" height="44" rx="2" fill="#8CCFB2" fill-opacity="0.65"/>
+          <rect x="234" y="268" width="92" height="8" rx="4" fill="#26966F"/>
+
+          <!-- Right Architectural Wing & Rooftop Greenery -->
+          <rect x="374" y="164" width="70" height="164" rx="6" fill="#26966F"/>
+          <rect x="386" y="182" width="46" height="128" rx="4" fill="#DCECE3" fill-opacity="0.32"/>
+          <line x1="386" y1="214" x2="432" y2="214" stroke="#174C3C" stroke-width="1.5" stroke-opacity="0.25"/>
+          <line x1="386" y1="246" x2="432" y2="246" stroke="#174C3C" stroke-width="1.5" stroke-opacity="0.25"/>
+          <line x1="386" y1="278" x2="432" y2="278" stroke="#174C3C" stroke-width="1.5" stroke-opacity="0.25"/>
+          <!-- Architectural Botanical Foliage Silhouette -->
+          <circle cx="400" cy="154" r="14" fill="#174C3C"/>
+          <circle cx="418" cy="150" r="17" fill="#26966F"/>
+          <circle cx="430" cy="158" r="11" fill="#8CCFB2"/>
+
+          <!-- CleanSphere Precision Badge Emblem Floating Top-Right -->
+          <g class="mv-pulse">
+            <circle cx="432" cy="86" r="30" fill="#174C3C"/>
+            <circle cx="432" cy="86" r="24" stroke="#8CCFB2" stroke-width="1.4" stroke-opacity="0.6"/>
+            <path d="M432 70 Q 433.8 84.2 448 86 Q 433.8 87.8 432 102 Q 430.2 87.8 416 86 Q 430.2 84.2 432 70 Z" fill="#C4D96B"/>
+          </g>
+
+          <!-- Clean Calibration Sync Badge Bottom-Left -->
+          <g>
+            <rect x="74" y="248" width="114" height="44" rx="10" fill="#FFFFFF" stroke="#26966F" stroke-width="1.5"/>
+            <circle cx="94" cy="270" r="8" fill="#DCECE3"/>
+            <path d="M90.5 270 L93 272.5 L98 267.5" stroke="#174C3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="110" y="263" width="60" height="5" rx="2.5" fill="#174C3C"/>
+            <rect x="110" y="273" width="42" height="4" rx="2" fill="#8CCFB2"/>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="../index.html">
+            <svg class="brand-logo__mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <path class="brand-logo__ring" d="M37.99 29.12 A 17.5 17.5 0 1 1 32.77 8.20" stroke-width="3.1" stroke-linecap="round"/>
+              <path d="M9.7 29.2 A 14 14 0 0 1 12.1 12.1" stroke="#8CCFB2" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+              <path class="brand-logo__orb-top" d="M28.69 14.57 A 10 10 0 0 0 14.34 28.43 C 17.2 20.2 24.8 21.6 28.69 14.57 Z"/>
+              <path class="brand-logo__orb-bottom" d="M29.66 15.57 A 10 10 0 0 1 15.31 29.43 C 19.2 22.4 26.8 23.8 29.66 15.57 Z"/>
+              <path class="brand-logo__gleam" d="M35.5 5.2 Q 36.2 9.8 40.8 10.5 Q 36.2 11.2 35.5 15.8 Q 34.8 11.2 30.2 10.5 Q 34.8 9.8 35.5 5.2 Z"/>
+            </svg>
+            <span class="brand-logo__text">
+              <span class="brand-logo__name"><span class="brand-logo__clean">Clean</span><span class="brand-logo__sphere">Sphere</span></span>
+              <span class="brand-logo__sub">Commercial Care</span>
+            </span>
+          </a>
+          <p>Professional commercial cleaning and customized facility maintenance built around dependable routines, trained personnel, and attentive service planning.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home 1 — General Cleaning</a></li>
+            <li><a href="home-2.html">Home 2 — Specialized Solutions</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog &amp; Insights</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Cleaning Services</h3>
+          <ul class="footer-links">
+            <li><a href="service-details.html?service=office-cleaning">Office Cleaning</a></li>
+            <li><a href="service-details.html?service=commercial-cleaning">Commercial Cleaning</a></li>
+            <li><a href="service-details.html?service=industrial-cleaning">Industrial Cleaning</a></li>
+            <li><a href="service-details.html?service=housekeeping">Housekeeping Services</a></li>
+            <li><a href="service-details.html?service=deep-cleaning">Deep Cleaning</a></li>
+            <li><a href="service-details.html?service=customized-maintenance">Customized Maintenance</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Industries Served</h3>
+          <ul class="footer-links">
+            <li><a href="home-2.html#industries">Corporate &amp; Offices</a></li>
+            <li><a href="home-2.html#industries">Retail &amp; Shopping</a></li>
+            <li><a href="home-2.html#industries">Hospitality &amp; Venues</a></li>
+            <li><a href="home-2.html#industries">Manufacturing &amp; Warehousing</a></li>
+            <li><a href="services.html#industries">Healthcare &amp; Education</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Pricing &amp; Contact</h3>
+          <ul class="footer-links">
+            <li><a href="pricing.html#essential">Essential Package</a></li>
+            <li><a href="pricing.html#professional">Professional Package</a></li>
+            <li><a href="pricing.html#comprehensive">Comprehensive Package</a></li>
+            <li><a href="pricing.html#comparison">Package Comparison</a></li>
+            <li><a href="contact.html">[Editable Office Address]</a></li>
+            <li><a href="contact.html">[enquiries@cleansphere.example]</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; CleanSphere Commercial Cleaning Services. Editable front-end website template.</span>
+        <div class="footer-bottom__links">
+          <a href="sitemap.html">Sitemap</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="../index.html">Back to Home</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="404.html">404 Error Page</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/forms.js" defer></script>
+</body>
+</html>
