@@ -155,6 +155,40 @@
           })
           .join('');
       }
+
+      /* Dynamic Social Share Links */
+      const shareUrl = encodeURIComponent(window.location.href);
+      const shareTitle = encodeURIComponent(`${article.title} | CleanSphere Insights`);
+      const setHref = (id, url) => {
+        const el = document.getElementById(id);
+        if (el) el.setAttribute('href', url);
+      };
+      setHref('share-whatsapp', `https://wa.me/?text=${shareTitle}%20${shareUrl}`);
+      setHref('share-linkedin', `https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}`);
+      setHref('share-facebook', `https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`);
+      setHref('share-x', `https://x.com/intent/tweet?text=${shareTitle}&url=${shareUrl}`);
+      setHref('share-email', `mailto:?subject=${shareTitle}&body=${encodeURIComponent(article.title + '\n\n')}${shareUrl}`);
+
+      const copyBtn = document.getElementById('share-copy');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', async () => {
+          try {
+            if (navigator.clipboard && window.isSecureContext) {
+              await navigator.clipboard.writeText(window.location.href);
+            } else {
+              const temp = document.createElement('input');
+              temp.value = window.location.href;
+              document.body.appendChild(temp);
+              temp.select();
+              document.execCommand('copy');
+              temp.remove();
+            }
+            window.CleanSphereUI?.showToast('Link copied', 'Article URL copied to your clipboard.');
+          } catch {
+            window.CleanSphereUI?.showToast('Copy unavailable', 'Use your browser address bar to copy this link.', 'error');
+          }
+        });
+      }
     }
   });
 })();
