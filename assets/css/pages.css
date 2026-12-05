@@ -9,22 +9,22 @@
   padding-block: clamp(3rem, 6vw, 5.25rem);
   overflow: hidden;
   background: radial-gradient(circle at 88% 18%, rgba(140, 207, 178, 0.22), transparent 48%),
-              linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-page) 100%);
+    linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-page) 100%);
 }
 
 [data-theme="dark"] .hero-editorial {
   background: radial-gradient(circle at 88% 18%, rgba(38, 150, 111, 0.18), transparent 48%),
-              linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-page) 100%);
+    linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-page) 100%);
 }
 
 [dir="rtl"] .hero-editorial {
   background: radial-gradient(circle at 12% 18%, rgba(140, 207, 178, 0.22), transparent 48%),
-              linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-page) 100%);
+    linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-page) 100%);
 }
 
 [dir="rtl"][data-theme="dark"] .hero-editorial {
   background: radial-gradient(circle at 12% 18%, rgba(38, 150, 111, 0.18), transparent 48%),
-              linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-page) 100%);
+    linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-page) 100%);
 }
 
 .hero-editorial__grid {
@@ -628,8 +628,8 @@
   flex-direction: column;
   gap: 0.55rem;
   transition: border-color var(--duration-fast) ease,
-              background-color var(--duration-fast) ease,
-              box-shadow var(--duration-fast) ease;
+    background-color var(--duration-fast) ease,
+    box-shadow var(--duration-fast) ease;
 }
 
 .enquiry-option:hover {
@@ -846,14 +846,14 @@
   padding: clamp(1.25rem, 3vw, 2rem);
   border-radius: var(--radius-lg);
   background: radial-gradient(circle at 50% 45%, rgba(140, 207, 178, 0.22), transparent 68%),
-              var(--bg-surface);
+    var(--bg-surface);
   border: 1px solid var(--border-subtle);
   box-shadow: var(--shadow-lg);
 }
 
 [data-theme="dark"] .maintenance-vector {
   background: radial-gradient(circle at 50% 45%, rgba(38, 150, 111, 0.2), transparent 68%),
-              var(--bg-surface);
+    var(--bg-surface);
 }
 
 .maintenance-vector svg {
@@ -874,19 +874,34 @@
 }
 
 @keyframes mvRotate {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @keyframes mvBeat {
-  0%, 100% { transform: scale(1); opacity: 0.92; }
-  50% { transform: scale(1.08); opacity: 1; }
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.92;
+  }
+
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
 }
 
 @media (max-width: 640px) {
   .notify-form-row {
     grid-template-columns: 1fr;
   }
+
   .timer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -894,6 +909,7 @@
 
 /* ---- Responsive Rules for Page Layouts ---- */
 @media (max-width: 1024px) {
+
   .hero-editorial__grid,
   .hero-panoramic__inner,
   .page-hero__grid,
@@ -926,6 +942,7 @@
 }
 
 @media (max-width: 680px) {
+
   .hero-pillars,
   .hero-panoramic__tags,
   .mission-grid,
