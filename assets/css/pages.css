@@ -728,7 +728,10 @@
 
 /* ---- 404 & Coming Soon Status Pages ---- */
 .status-section {
-  padding-block: clamp(3.5rem, 7vw, 6.5rem);
+  min-height: calc(100vh - 76px);
+  display: flex;
+  align-items: center;
+  padding-block: clamp(2.5rem, 5.5vw, 5rem);
 }
 
 .status-grid {
