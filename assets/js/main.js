@@ -1,13 +1,13 @@
 /* ==========================================================================
-   CleanSphere Global UI Interactions (Vanilla JavaScript ES6)
+   ReCircle Global UI Interactions (Vanilla JavaScript ES6)
    Theme & RTL persistence, Navbar, Dropdowns, Drawer, Lightbox, Toasts, Reveal
    ========================================================================== */
 
 (() => {
   'use strict';
 
-  const STORAGE_THEME = 'cleansphere-theme';
-  const STORAGE_DIR = 'cleansphere-dir';
+  const STORAGE_THEME = 'recircle-theme';
+  const STORAGE_DIR = 'recircle-dir';
 
   const UI = {
     init() {
@@ -406,6 +406,6 @@
     }
   };
 
-  window.CleanSphereUI = UI;
+  window.ReCircleUI = UI;
   document.addEventListener('DOMContentLoaded', () => UI.init());
 })();

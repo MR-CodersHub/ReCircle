@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CleanSphere Page-Specific Editorial Layouts
+   ReCircle Page-Specific Editorial Layouts
    Distinct compositions for each page while maintaining unified design language
    ========================================================================== */
 
@@ -301,7 +301,7 @@
   gap: 1.75rem;
 }
 
-/* ---- Image-Led Why CleanSphere Band ---- */
+/* ---- Image-Led Why ReCircle Band ---- */
 .why-layout {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);

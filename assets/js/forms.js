@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CleanSphere Forms, Enquiries, Accordions & Plan Fit Helper
+   ReCircle Forms, Enquiries, Accordions & Plan Fit Helper
    All form interactions strictly validate inputs and provide honest front-end demo feedback.
    ========================================================================== */
 
@@ -138,7 +138,7 @@
             feedback.className = 'form-feedback form-feedback--error is-visible';
             feedback.textContent = 'Please complete all highlighted required quotation fields before submitting.';
           }
-          window.CleanSphereUI?.showToast('Missing details', 'Please review the highlighted quotation fields.', 'error');
+          window.ReCircleUI?.showToast('Missing details', 'Please review the highlighted quotation fields.', 'error');
           return;
         }
 
@@ -147,7 +147,7 @@
           feedback.className = 'form-feedback form-feedback--success is-visible';
           feedback.textContent = `Front-end validation complete for ${company}. Note: This static website demonstration is not connected to a live mail or CRM server—no quotation enquiry has been transmitted.`;
         }
-        window.CleanSphereUI?.showToast(
+        window.ReCircleUI?.showToast(
           'Quotation preview validated',
           'Front-end demonstration only: connect a backend endpoint to transmit enquiries.'
         );
@@ -176,7 +176,7 @@
             feedback.className = 'form-feedback form-feedback--error is-visible';
             feedback.textContent = 'Please complete all required site visit details and select at least one service to assess.';
           }
-          window.CleanSphereUI?.showToast('Incomplete site visit request', 'Please review the highlighted fields.', 'error');
+          window.ReCircleUI?.showToast('Incomplete site visit request', 'Please review the highlighted fields.', 'error');
           return;
         }
 
@@ -185,7 +185,7 @@
           feedback.className = 'form-feedback form-feedback--success is-visible';
           feedback.textContent = `Front-end validation complete for ${dateVal}. Note: This demonstration interface does not transmit requests or automatically confirm site visit appointments without a connected backend.`;
         }
-        window.CleanSphereUI?.showToast(
+        window.ReCircleUI?.showToast(
           'Site visit preview validated',
           'Front-end demonstration only: appointments require backend scheduling integration.'
         );
@@ -256,7 +256,7 @@
       const secsEl = countdownEl.querySelector('[data-timer-secs]');
       const statusTextEl = document.getElementById('maintenance-timer-status');
 
-      const STORAGE_TARGET = 'cleansphere-maint-target';
+      const STORAGE_TARGET = 'recircle-maint-target';
       const customTarget = countdownEl.getAttribute('data-target-date');
       let targetMs = customTarget ? Date.parse(customTarget) : NaN;
 
@@ -312,7 +312,7 @@
           feedback.className = 'form-feedback form-feedback--success is-visible';
           feedback.textContent = 'Front-end demonstration only: Email validated locally. Notification subscriptions require a connected backend.';
         }
-        window.CleanSphereUI?.showToast(
+        window.ReCircleUI?.showToast(
           'Notification preview validated',
           'Email format verified locally (demonstration mode).'
         );

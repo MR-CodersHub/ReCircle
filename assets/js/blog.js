@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CleanSphere Blog Filtering & Dynamic Article Details (Pages 6 & 7)
+   ReCircle Blog Filtering & Dynamic Article Details (Pages 6 & 7)
    ========================================================================== */
 
 (() => {
@@ -9,7 +9,7 @@
   const checkIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>`;
 
   document.addEventListener('DOMContentLoaded', () => {
-    const data = window.CleanSphereData?.articles;
+    const data = window.ReCircleData?.articles;
     if (!data) return;
 
     /* ---- Page 6: Blog Listing & Interactive Category Filter ---- */
@@ -86,7 +86,7 @@
       const slug = params.get('article');
       const article = slug && data[slug] ? data[slug] : data['regular-office-cleaning'];
 
-      document.title = `${article.title} | CleanSphere Insights`;
+      document.title = `${article.title} | ReCircle Insights`;
 
       const catEl = document.getElementById('bd-category');
       const focusEl = document.getElementById('bd-focus');
@@ -158,7 +158,7 @@
 
       /* Dynamic Social Share Links */
       const shareUrl = encodeURIComponent(window.location.href);
-      const shareTitle = encodeURIComponent(`${article.title} | CleanSphere Insights`);
+      const shareTitle = encodeURIComponent(`${article.title} | ReCircle Insights`);
       const setHref = (id, url) => {
         const el = document.getElementById(id);
         if (el) el.setAttribute('href', url);
@@ -183,9 +183,9 @@
               document.execCommand('copy');
               temp.remove();
             }
-            window.CleanSphereUI?.showToast('Link copied', 'Article URL copied to your clipboard.');
+            window.ReCircleUI?.showToast('Link copied', 'Article URL copied to your clipboard.');
           } catch {
-            window.CleanSphereUI?.showToast('Copy unavailable', 'Use your browser address bar to copy this link.', 'error');
+            window.ReCircleUI?.showToast('Copy unavailable', 'Use your browser address bar to copy this link.', 'error');
           }
         });
       }

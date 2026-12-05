@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CleanSphere Base Styles, Typography & Logical RTL/LTR Support
+   ReCircle Base Styles, Typography & Logical RTL/LTR Support
    ========================================================================== */
 
 *,
@@ -392,7 +392,7 @@ textarea {
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-/* Subtle CleanSphere Geometric Accent */
+/* Subtle ReCircle Geometric Accent */
 .sphere-motif {
   position: absolute;
   pointer-events: none;

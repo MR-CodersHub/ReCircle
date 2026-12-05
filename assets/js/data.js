@@ -1,9 +1,9 @@
 /* ==========================================================================
-   CleanSphere Structured Content Data (ES6)
+   ReCircle Structured Content Data (ES6)
    Powers Service Details (Page 5) and Blog / Blog Details (Pages 6 & 7)
    ========================================================================== */
 
-window.CleanSphereData = {
+window.ReCircleData = {
   services: {
     'office-cleaning': {
       slug: 'office-cleaning',
@@ -14,7 +14,7 @@ window.CleanSphereData = {
       imageAlt: 'Spotless modern corporate executive office workstations in natural morning light',
       overviewTitle: 'Consistent Upkeep for Productive Workplaces',
       overviewParagraphs: [
-        'Clean, well-organized office spaces shape how employees work and how clients experience your organization. CleanSphere delivers reliable office cleaning programs tailored around your floor layout, foot traffic, and preferred operating hours.',
+        'Clean, well-organized office spaces shape how employees work and how clients experience your organization. ReCircle delivers reliable office cleaning programs tailored around your floor layout, foot traffic, and preferred operating hours.',
         'From quiet morning preparation to discreet end-of-day reset routines, our trained cleaning personnel follow clear facility checklists covering desks, shared conference rooms, pantries, floors, and washrooms.'
       ],
       applications: [
@@ -61,7 +61,7 @@ window.CleanSphereData = {
       imageAlt: 'Gleaming modern commercial building atrium and retail gallery with polished stone floor',
       overviewTitle: 'Presentation-Focused Care for Public & Client Spaces',
       overviewParagraphs: [
-        'Customer-facing venues depend on immaculate presentation from opening hour to close. CleanSphere maintains retail storefronts, commercial atriums, hospitality lobbies, and showrooms with systematic attention to floors, glazing, and guest amenities.',
+        'Customer-facing venues depend on immaculate presentation from opening hour to close. ReCircle maintains retail storefronts, commercial atriums, hospitality lobbies, and showrooms with systematic attention to floors, glazing, and guest amenities.',
         'Cleaning schedules are carefully timed around customer operating hours so floor care, glass detailing, and shared facility upkeep happen smoothly without disrupting visitors or staff.'
       ],
       applications: [
@@ -108,7 +108,7 @@ window.CleanSphereData = {
       imageAlt: 'Spotless modern logistics warehouse aisle with commercial walk-behind floor scrubber',
       overviewTitle: 'Condition-Adapted Cleaning for Operational Environments',
       overviewParagraphs: [
-        'Industrial sites, warehouses, and manufacturing premises present distinct layout conditions, floor surfaces, and operational safety rules. CleanSphere structures industrial cleaning strictly around a thorough site assessment and your facility safety protocols.',
+        'Industrial sites, warehouses, and manufacturing premises present distinct layout conditions, floor surfaces, and operational safety rules. ReCircle structures industrial cleaning strictly around a thorough site assessment and your facility safety protocols.',
         'Rather than applying a one-size-fits-all routine, our team coordinates cleaning intervals around shift schedules, loading bay activity, and clearly designated pedestrian and storage zones.'
       ],
       applications: [
@@ -155,7 +155,7 @@ window.CleanSphereData = {
       imageAlt: 'Immaculate modern commercial hospitality lounge and washroom vestibule with stone and chrome surfaces',
       overviewTitle: 'Orderly, Well-Stocked Shared Amenities Every Hour',
       overviewParagraphs: [
-        'High-occupancy buildings require continuous care between major cleaning shifts. CleanSphere housekeeping services maintain washrooms, guest lounges, break areas, and common corridors so facilities remain organized all day long.',
+        'High-occupancy buildings require continuous care between major cleaning shifts. ReCircle housekeeping services maintain washrooms, guest lounges, break areas, and common corridors so facilities remain organized all day long.',
         'Our housekeeping personnel integrate discreetly into corporate buildings, hospitality properties, and educational campuses with clear routines and reliable communication.'
       ],
       applications: [
@@ -202,7 +202,7 @@ window.CleanSphereData = {
       imageAlt: 'Commercial cleaning specialist performing detailed surface care in a modern facility interior',
       overviewTitle: 'Detailed Periodic Care Beyond Daily Routines',
       overviewParagraphs: [
-        'Even well-maintained buildings accumulate residue in hard-to-reach fixtures, grout lines, high surfaces, and busy shared zones over time. CleanSphere deep cleaning targets those cumulative buildup areas systematically.',
+        'Even well-maintained buildings accumulate residue in hard-to-reach fixtures, grout lines, high surfaces, and busy shared zones over time. ReCircle deep cleaning targets those cumulative buildup areas systematically.',
         'Whether booked as a quarterly facility refresh, pre-occupancy clean, or seasonal reset alongside ongoing maintenance, every deep clean follows an itemized room-by-room scope.'
       ],
       applications: [
@@ -250,7 +250,7 @@ window.CleanSphereData = {
       overviewTitle: 'One Coordinated Program Built Around Your Building',
       overviewParagraphs: [
         'Every commercial property operates on its own rhythm. Multi-tenant offices, mixed retail-and-workspace complexes, and industrial sites often require different frequencies for different zones.',
-        'CleanSphere designs customized facility maintenance plans that unify daily workspace cleaning, weekly common-area care, monthly floor maintenance, and scheduled deep cleans into one clear, reviewable service plan.'
+        'ReCircle designs customized facility maintenance plans that unify daily workspace cleaning, weekly common-area care, monthly floor maintenance, and scheduled deep cleans into one clear, reviewable service plan.'
       ],
       applications: [
         'Multi-floor commercial buildings and mixed-use complexes',
@@ -522,7 +522,7 @@ window.CleanSphereData = {
       category: 'Facility Maintenance',
       readingFocus: 'Procurement & Planning Guide',
       featured: false,
-      image: '../assets/images/why-cleansphere-inspection.jpg',
+      image: '../assets/images/why-recircle-inspection.jpg',
       imageAlt: 'Facility supervisor reviewing cleaning quality checklist in a bright corporate corridor',
       summary: 'Practical criteria for selecting a reliable cleaning partner—from site visits and clear scopes of work to communication and service reviews.',
       intro: 'Selecting a commercial cleaning partner is an operational decision that affects facility presentation, staff comfort, and building upkeep every single day. Looking beyond surface-level promises helps businesses choose dependable long-term support.',

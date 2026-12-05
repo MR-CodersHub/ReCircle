@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CleanSphere Service Details Dynamic Renderer (Page 5)
+   ReCircle Service Details Dynamic Renderer (Page 5)
    Reads ?service= query parameter and updates all sections dynamically
    ========================================================================== */
 
@@ -8,7 +8,7 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     const root = document.querySelector('[data-service-details-page]');
-    const data = window.CleanSphereData?.services;
+    const data = window.ReCircleData?.services;
     if (!root || !data) return;
 
     const params = new URLSearchParams(window.location.search);
@@ -27,7 +27,7 @@
         window.history.replaceState({}, '', nextUrl);
       }
 
-      document.title = `${s.title} | CleanSphere Commercial Cleaning`;
+      document.title = `${s.title} | ReCircle Commercial Cleaning`;
 
       // Switcher tabs
       document.querySelectorAll('[data-service-tab]').forEach((btn) => {
